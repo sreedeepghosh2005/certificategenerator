@@ -1,0 +1,26 @@
+{
+  "template_path": "C:/Users/Sreedeep/Downloads/ChatGPT Image Jul 2, 2026, 06_39_29 PM.png",
+  "excel_path": "C:/Users/Sreedeep/Downloads/Untitled spreadsheet.xlsx",
+  "output_folder": "D:/cert",
+  "output_format": "PNG",
+  "theme": "dark",
+  "last_folder": "C:\\Users\\Sreedeep\\Downloads",
+  "fields": [
+    {
+      "column": "Keshov Dhanuka",
+      "x": 775,
+      "y": 705,
+      "font_name": "AGENCYB",
+      "font_path": "C:\\WINDOWS\\Fonts\\AGENCYB.TTF",
+      "font_size": 38,
+      "color": [
+        20,
+        20,
+        80
+      ],
+      "alignment": "center",
+      "min_size": 28,
+      "max_size": 90
+    }
+  ]
+}
